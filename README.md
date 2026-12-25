@@ -1,16 +1,21 @@
-## Hi there 👋
+# Morning, I'm NovaEmber31 💡
 
-<!--
-**NovaEmber31/NovaEmber31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer who is into camping and kernel hacking
 
-Here are some ideas to get you started:
+> Hi! Computer science student — R — swimming & synths 🧠 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** PHP, JavaScript & React, Ruby, Lua, Kotlin & Android, Python, Go & Rust, Swift
+
+### A few things about me
+
+- 📍 Based in Bern, Switzerland
+- 🔭 Currently building a game prototype
+
+### Off-screen
+
+- Loves game dev and gardening
+- Weekends are for side projects and long walks
+
+### Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
